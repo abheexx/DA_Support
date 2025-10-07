@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Cypress",
+    "slug": "cypress",
+    "aliases": ["Cypress Hall"],
+    "address": "Cypress Hall, Gainesville, FL",
+    "mapUrl": "https://maps.ufl.edu/cypress",
+    "locations": {
+      "packages": { "label": "Back closet - left shelf", "howToAccess": "Ask clerk for closet key. Packages sorted A–Z." },
+      "keys":     { "label": "Desk drawer 2 (blue tray)", "howToAccess": "Sign key log before/after shift." },
+      "common":   { "label": "1st floor lounge", "howToAccess": "Open 24/7 with DA fob." },
+      "supplies": { "label": "Cabinet behind desk", "howToAccess": "Use DA fob; refill log in binder." }
+    },
+    "rules": [
+      "Quiet hours 10pm–8am",
+      "Scan packages at intake; tag with last name",
+      "Lost key protocol: notify clerk immediately"
+    ],
+    "quickTips": [
+      "Prime rush: 5–7pm mail runs",
+      "Keep blue tray sorted by room number"
+    ],
+    "clerk": { "name": "Sam Lee", "email": "samlee@housing.ufl.edu", "phone": "352-xxx-xxxx", "officeHours": "M–F 9a–5p" }
+  },
+  {
+    "name": "Infinity",
+    "slug": "infinity",
+    "aliases": ["Infinity Hall"],
+    "address": "Infinity Hall, Gainesville, FL",
+    "mapUrl": "",
+    "locations": {
+      "packages": { "label": "Mailroom behind reception", "howToAccess": "Badge + code 1425" },
+      "keys":     { "label": "Wall key box #1", "howToAccess": "Use master key; log sheet on clipboard" },
+      "common":   { "label": "2nd floor multipurpose", "howToAccess": "Request booking sheet from clerk" },
+      "supplies": { "label": "Closet A", "howToAccess": "Ask clerk; restock before shift end" }
+    },
+    "rules": [
+      "Guest sign-in mandatory after 8pm",
+      "Report damaged packages to clerk"
+    ],
+    "quickTips": ["Expect Amazon bulk on Mondays"],
+    "clerk": { "name": "Riley Chen", "email": "rchen@housing.ufl.edu", "phone": "352-xxx-xxxx", "officeHours": "M–F 10a–6p" }
+  },
+  { 
+    "name": "Murphree", 
+    "slug": "murphree", 
+    "aliases": [], 
+    "address": "", 
+    "mapUrl": "", 
+    "locations": { 
+      "packages": { "label": "Mail alcove", "howToAccess": "" }, 
+      "keys": { "label": "Drawer 1", "howToAccess": "" }, 
+      "common": { "label": "North lounge", "howToAccess": "" }, 
+      "supplies": { "label": "Cabinet 2", "howToAccess": "" } 
+    }, 
+    "rules": ["ID check after 9pm"], 
+    "quickTips": ["Lounge fills before game nights"], 
+    "clerk": { "name": "—", "email": "", "phone": "", "officeHours": "" } 
+  },
+  { 
+    "name": "Tolbert", 
+    "slug": "tolbert", 
+    "aliases": [], 
+    "address": "", 
+    "mapUrl": "", 
+    "locations": { 
+      "packages": { "label": "Back shelf B", "howToAccess": "" }, 
+      "keys": { "label": "Key box 2", "howToAccess": "" }, 
+      "common": { "label": "Ground floor lounge", "howToAccess": "" }, 
+      "supplies": { "label": "Desk side cabinet", "howToAccess": "" } 
+    }, 
+    "rules": [], 
+    "quickTips": [], 
+    "clerk": { "name": "", "email": "", "phone": "", "officeHours": "" } 
+  },
+  { 
+    "name": "Keys", 
+    "slug": "keys", 
+    "aliases": ["Keys Complex"], 
+    "address": "", 
+    "mapUrl": "", 
+    "locations": { 
+      "packages": { "label": "Mailroom A", "howToAccess": "" }, 
+      "keys": { "label": "Drawer 3", "howToAccess": "" }, 
+      "common": { "label": "Rec room", "howToAccess": "" }, 
+      "supplies": { "label": "Supply closet", "howToAccess": "" } 
+    }, 
+    "rules": [], 
+    "quickTips": [], 
+    "clerk": { "name": "", "email": "", "phone": "", "officeHours": "" } 
+  },
+  { 
+    "name": "Springs", 
+    "slug": "springs", 
+    "aliases": ["Springs Complex"], 
+    "address": "", 
+    "mapUrl": "", 
+    "locations": { 
+      "packages": { "label": "Back room", "howToAccess": "" }, 
+      "keys": { "label": "Wall locker", "howToAccess": "" }, 
+      "common": { "label": "Community lounge", "howToAccess": "" }, 
+      "supplies": { "label": "Cabinet C", "howToAccess": "" } 
+    }, 
+    "rules": [], 
+    "quickTips": [], 
+    "clerk": { "name": "", "email": "", "phone": "", "officeHours": "" } 
+  },
+  { 
+    "name": "Honors", 
+    "slug": "honors", 
+    "aliases": ["Hume Honors"], 
+    "address": "", 
+    "mapUrl": "", 
+    "locations": { 
+      "packages": { "label": "Mail counter", "howToAccess": "" }, 
+      "keys": { "label": "Key drawer", "howToAccess": "" }, 
+      "common": { "label": "Honors lounge", "howToAccess": "" }, 
+      "supplies": { "label": "Closet B", "howToAccess": "" } 
+    }, 
+    "rules": [], 
+    "quickTips": [], 
+    "clerk": { "name": "", "email": "", "phone": "", "officeHours": "" } 
+  }
+]
